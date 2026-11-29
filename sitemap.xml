@@ -22,6 +22,8 @@
   <url><loc>https://www.srdigitalworld.shop/products/linkedin/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.srdigitalworld.shop/products/lovable/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.srdigitalworld.shop/products/muse/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.srdigitalworld.shop/products/chatgpt/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.srdigitalworld.shop/products/windows11/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.srdigitalworld.shop/products/netflix/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.srdigitalworld.shop/products/nordvpn/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.srdigitalworld.shop/products/notion/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -97,6 +99,18 @@
   <url>
     <loc>https://www.srdigitalworld.shop/blog/muse-ai-token-price-pakistan/</loc>
     <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.srdigitalworld.shop/blog/chatgpt-plus-price-pakistan/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.srdigitalworld.shop/blog/windows-11-pro-price-pakistan/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
