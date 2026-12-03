@@ -11,7 +11,7 @@
 var SR_STOCK = {
   canva: 250,
   capcut: 7,
-  gemini: 20,
+  gemini: null,
   adobe: 66,
   figma: 20,
   framer: 2,
