@@ -89,6 +89,7 @@
 <meta property="og:image:alt" content="Apple Music">
 <meta property="og:image:width" content="128">
 <meta property="og:image:height" content="128">
+<script defer src="/analytics.js"></script>
 </head>
 <body>
 <a href="https://wa.me/923229952880" target="_blank" class="wa-float"><i class="fa-brands fa-whatsapp"></i></a>
@@ -297,11 +298,12 @@ function sendPdOrder(){
     priceText='Rs. '+base;
   }
   var msg='Hello!\n\nI want to place an order:\n🛍️ *Product:* '+PNAME+' ('+PLANS[curPlan][1]+')\n💵 *Price:* '+priceText+'\n👤 *Name:* '+name+'\n📞 *Phone:* '+phone+'\n\n_Order from SR Digital World website_';
+  document.dispatchEvent(new Event('srd:order'));
   window.open('https://wa.me/923229952880?text='+encodeURIComponent(msg),'_blank');
   closePdModal();
 }
 </script>
-<script src="/cart.js?v=2"></script>
+<script src="/cart.js?v=3"></script>
 <script src="/stock.js?v=2"></script>
 <script>(function(){var s=window.SR_STOCK&&window.SR_STOCK[PD_SLUG];var el=document.getElementById('pdStockText');if(el&&typeof s==='number'){el.textContent=s+' in stock - delivery via WhatsApp';}})();</script>
 <script src="/promo-1111.js?v=3"></script>
