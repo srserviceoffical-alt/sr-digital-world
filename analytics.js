@@ -2,7 +2,7 @@
 // A WhatsApp handoff is an order enquiry, never evidence of payment.
 (() => {
   'use strict';
-  const id = '';
+  const id = 'G-1H0TMS3XV9';
   if (!/^G-[A-Z0-9]+$/.test(id) || location.origin !== 'https://www.srdigitalworld.shop' ||
       window.srdAnalyticsStarted || navigator.globalPrivacyControl === true) return;
   window.srdAnalyticsStarted = true;
