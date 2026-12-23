@@ -49,6 +49,7 @@
       if(!plan){ var p = document.querySelector('.pd-plan.active'); if(p) plan = p.textContent.trim(); }
     }
     pushItem(name, plan, price);
+    document.dispatchEvent(new CustomEvent('srd:added', {detail:btn}));
   };
   window.srAddBundleToCart = function(){
     var sel = document.querySelectorAll('.bundle-card.selected');
@@ -58,6 +59,7 @@
     var totalEl = document.getElementById('bsTotal');
     var total = totalEl ? totalEl.textContent.replace('Rs.', '').trim() : '';
     pushItem('Bundle Deal (' + sel.length + ' tools)', names.join(', '), total);
+    document.dispatchEvent(new CustomEvent('srd:added'));
   };
   window.srRemoveFromCart = function(i){
     var items = getCart();

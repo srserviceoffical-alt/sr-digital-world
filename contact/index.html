@@ -51,6 +51,7 @@
 <meta name="twitter:description" content="Contact SR Digital World in Pakistan to ask about digital tools, confirm availability or get help with an existing order.">
 <meta name="twitter:image" content="https://www.srdigitalworld.shop/images/og-banner.jpg">
 <meta property="og:image:alt" content="SR Digital World">
+<script defer src="/analytics.js"></script>
 </head>
 <body>
 
@@ -173,10 +174,11 @@ function sendContactForm(){
     return;
   }
   const msg=`Hello!\n\n👤 *Name:* ${name}\n📞 *Phone:* ${phone}\n📝 *Subject:* ${subject||'General Inquiry'}\n\n💬 *Message:*\n${message}\n\n_From SR Digital World contact page_`;
+  document.dispatchEvent(new Event('srd:contact'));
   window.open('https://wa.me/923229952880?text='+encodeURIComponent(msg),'_blank');
 }
 </script>
-<script src="/cart.js?v=2"></script>
+<script src="/cart.js?v=3"></script>
 <script src="/promo-1111.js?v=3"></script>
 </body>
 </html>
